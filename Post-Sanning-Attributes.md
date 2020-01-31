@@ -3,11 +3,21 @@ n MISS 0.1  ...
 
 | Attribute Code | Attribute Name | Allowed Values | Description|
 |---|---|---|---|
-| MISS-0.1-01 | ID | Text | Textual string of letters starting with the country code (according to standard ISO1366 alpha2) followed by the underscore “_” and post-fixed by a biobank ID or name specified by its juristic person (nationally specific)|
-| MISS-0.1-02  | Acronym | Text | Textual string of short name in use for the biobank. If applicable|
-| MISS-0.1-03  | Name | Text | Textual string of letters denoting the name of the biobank in English|
-| MISS-0.1-04 | URL | Text | Textual string of letters with the complete http-address for the biobank|
-| MISS-0.1-05 | Juristic Person | Text | Textual string of letters denoting the juristic person e.g. a university, concern, county council etc. for the biobank|
-| MISS-0.1-06 | Country | Text | ISO-standard (3166 alpha2), two letter code for the country of the biobank|
-| MISS-0.1-07 | Contact Information | Structured data | Contact information for the contact person of the biobank [MIABIS-2-07](https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists#contact-information)|
-| MISS-0.1-108 | Description | Text | Textual string of letters with a description about the biobank in English.|
+| MISS-0.1-03-001 | PreviewAvailable | Boolean | Flag if a preview image is available |
+| MISS-0.1-03-002 | LabelAvailable | Boolean | Flag if a label image is available |
+| MISS-0.1-03-003 | StitchingErrorRate | Number | Count of stiching erros |
+| MISS-0.1-03-004 | OOFErrorRate | Number | Count of pixes out of focus |
+| MISS-0.1-03-005 | TisuueAreaNotScanned | Boolean | Flag if the compelte tissue is scanned |
+| MISS-0.1-03-006 | MD5Checksum | Number | MD5 Checksum of the complete scan |
+| MISS-0.1-03-007 | CompessionType | Text | Compession type of the scan |
+| MISS-0.1-03-008 | ComressionQuality | Text | Compession quality of the scan |
+| MISS-0.1-03-009 | FileFormat | Text | File format |
+| MISS-0.1-03-010 | FileFormatVersion | Text | Version of the file format |
+| MISS-0.1-03-011 | Filesize | Number | File size in byte |
+| MISS-0.1-03-012 | Resolution | Number | Scanning resolution in µm/pixel |
+| MISS-0.1-03-013 | PixelDimensions | Array | Image size in pixels |
+| MISS-0.1-03-014 | Levels | Array | Pyramid layer description if avaiable in the file |
+| MISS-0.1-03-015 | FormatUsage | Text | Type of the file format (Achive, Processing, Viewing, ML....) |
+| MISS-0.1-03-016 | Annonymized | Boolean | Falg if the slides is annonymized |
+| MISS-0.1-03-017 | ImageParameterTags | Array of Tags | Additional informations about the image |
+| MISS-0.1-03-018 | ScanQualityTags | Array of Tags | Additional informations about the scan quality |
