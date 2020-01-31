@@ -3,11 +3,20 @@ In MISS 0.1  ...
 
 | Attribute Code | Attribute Name | Allowed Values | Description|
 |---|---|---|---|
-| MISS-0.1-01 | ID | Text | Textual string of letters starting with the country code (according to standard ISO1366 alpha2) followed by the underscore “_” and post-fixed by a biobank ID or name specified by its juristic person (nationally specific)|
-| MISS-0.1-02  | Acronym | Text | Textual string of short name in use for the biobank. If applicable|
-| MISS-0.1-03  | Name | Text | Textual string of letters denoting the name of the biobank in English|
-| MISS-0.1-04 | URL | Text | Textual string of letters with the complete http-address for the biobank|
-| MISS-0.1-05 | Juristic Person | Text | Textual string of letters denoting the juristic person e.g. a university, concern, county council etc. for the biobank|
-| MISS-0.1-06 | Country | Text | ISO-standard (3166 alpha2), two letter code for the country of the biobank|
-| MISS-0.1-07 | Contact Information | Structured data | Contact information for the contact person of the biobank [MIABIS-2-07](https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists#contact-information)|
-| MISS-0.1-108 | Description | Text | Textual string of letters with a description about the biobank in English.|
+| MISS-0.1-01-001 | Slide-UUID | Text | Unique indentifier of the Slide |
+| MISS-0.1-01-002 | SampleSource-UUID | Text | Unique indentifier of the Sample Source |
+| MISS-0.1-01-003 | Case-UUID | Text | Unique indentifier of the Case |
+| MISS-0.1-01-004 | SampleCreationDate | Date, ISO8601 | The date and time (YYYYMMDDThhmm) when the sample was created |
+| MISS-0.1-01-005 | Staining | Text | Staining method of the tissue |
+| MISS-0.1-01-006 | LabelTranscript | Text | Transcriped slide label |
+| MISS-0.1-01-007 | Organism | Text | Type of the Organism (Human, Mouse,....) |
+| MISS-0.1-01-008 | OrganismPart | Text | Part of the Organism (Colon, Liver,....) |
+| MISS-0.1-01-009 | ExtractionMethod | Text | Type of the extraction (Biopsy, Operational Sample, ...) |
+| MISS-0.1-01-010 | SlideType | Text | Slide Type (TMA, Cellsmear, ...)  |
+| MISS-0.1-01-011 | SampleSourceTags | Array of Tags | Informations about the Sample Soure |
+| MISS-0.1-01-012 | StudyTags | Array of Tags | Informations about the Study  |
+| MISS-0.1-01-013 | CaseTags | Array of Tags | Informations about the Case (for example: ICD Codes, ...)  |
+| MISS-0.1-01-014 | SlideTags | Array of Tags | Informations about the Slide (for example: Gleason Score 3+4, ...) |
+| MISS-0.1-01-015 | SlideDimensions | Array | X and Y dimensions of the Slide in mm | 
+| MISS-0.1-01-016 | LabelDimensions | Array | X and Y dimensions of the Label area in mm |
+| MISS-0.1-01-017 | PreviewImage | JPG/PNG | Full low magification Image of the Slide |
