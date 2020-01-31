@@ -51,23 +51,9 @@ Slide cleaning:
 -	Generation of an MD5-Checksum or similar right after the scan was done. 
 
 
+## Related Standards and Efforts:
+* Link 1
+* Link 1
 
-
-
-
-
-## Additional components accepted by BBMRI-ERIC:
-* [Data describing Sample](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample)
-* [Data describing Sample Donor](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Donor)
-* Data describing Event
-
-## Additional components (under active development):
-* Data describing SOPs
-* Data describing image collections
-
-## Structured data and lists:
-* [Structured data and lists](https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists)
-
-## Machine readable implementations:
-* [MIABIS XML implementation](https://github.com/MIABIS/miabis-xml)
-* [Database implementation](https://github.com/MIABIS/miabis/wiki/Database-implementation)
+## Machine readable examples:
+* [MISS JSON example](https://github.com/MIABIS/miabis-xml)
