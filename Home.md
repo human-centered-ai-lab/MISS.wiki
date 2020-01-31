@@ -8,7 +8,7 @@ MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning
 * [Pre Scanning (Slide) Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Pre-Scanning--Attributes)
 * [Scanning Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Scanning-Attributes)
 * [ Post-Scanning (File) Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Post-Sanning-Attributes)
-* [Entire list of Attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
+* [Entire list of Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Entire-list-of-attributes)
 
 
 ## Minimal quality standards and workflow requirements
