@@ -6,7 +6,7 @@ The Minimal Information about Slides and Scans (MISS) aims to standardise data e
 
 MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning-Operations" and "Post-Scanning-Operations". 
 * [Pre Scanning (Slide) Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Pre-Scanning-(Slide)-Metadata)
-* [Scanning Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Scanning-Attributes)
+* [Scanning Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Scanning-Metadata)
 * [ Post-Scanning (File) Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Post-Scanning-(File)-Metadata)
 * [Entire list of Attributes](https://github.com/human-centered-ai-lab/MISS/wiki/Entire-list-of-attributes)
 
