@@ -2,6 +2,14 @@
 
 The Minimal Information about Slides and Scans (MISS) aims to standardise data elements used to describe glass slides and their scanned representation as whole slide images. High quality metadata and provenance information attached to glass slides and scans are essential assets to achieve the desired product quality in almost all areas of digital pathology. Especially when data sets are used to develop and validate algorithms in computational pathology, we need the appropriate information to document the technical and medical validation process and to support the regulatory approval.
 
+## MISS 0.1
+
+MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning-Operations" and "Post-Scanning-Operations". 
+* [Data describing Pre-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Biobank)
+* [Data describing Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Collection)
+* [Data describing Post-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
+* [Entire list of attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
+
 The following minimal quality standards and workflow requirements should be covered by MISS:
 
 ## Pre-Scanning-Operations
@@ -43,13 +51,7 @@ Post-Scanning-Operations
 
 
 
-## MISS 0.1
 
-MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning-Operations" and "Post-Scanning-Operations". 
-* [Data describing Pre-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Biobank)
-* [Data describing Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Collection)
-* [Data describing Post-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
-* [Entire list of attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
 
 ## Additional components accepted by BBMRI-ERIC:
 * [Data describing Sample](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample)
