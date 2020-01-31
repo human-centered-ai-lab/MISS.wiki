@@ -44,7 +44,7 @@ Slide cleaning:
 -	Documentation of the scanner (Software-version, settings, serial number,…) 
 -	Unique filename (ID) for the scans (not the same ID as on the slide)   
 
-###Post-Scanning-Operations
+### Post-Scanning-Operations
 -	Semi automated quality control of the scanned slides: 
 -	Percentage of scanning artifacts (Out-of-focus, stitching errors, color-correction errors,…) must be below a threshold according to intended use.
 -	Schedule rescan, for slides that does not fulfill the QC-Requirements. 
