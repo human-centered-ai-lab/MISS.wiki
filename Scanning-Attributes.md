@@ -3,7 +3,7 @@ n MISS 0.1  ...
 
 | Attribute Code | Attribute Name | Allowed Values | Description|
 |---|---|---|---|
-| MISS-0.1-02-001 | Scan-UUID | Text |  |
+| MISS-0.1-02-001 | Scan-UUID | Text | Unique identifier of the scan |
 | MISS-0.1-02-002 | SlideConditionTags | Array of Tags | Slide conditions before scanning (e.g: Scanable, unscanable, bleached, cracked cover,..) |
 | MISS-0.1-02-003 | SlidePreprocessing | Array of Tags | Slide operations performed before scanning (e.g: Cleaned, Re-covered) |
 | MISS-0.1-02-004 | ScannerType | Text | Manufacturer and type of the scanner |
@@ -16,7 +16,7 @@ n MISS 0.1  ...
 | MISS-0.1-02-011 | ScannerFW-Version | Text | Firmware version of the Scanner |
 | MISS-0.1-02-012 | ScanningMode | Text | Scanning mode of the scanner (e.g: Automated, Semi-Automated, Manuel)  |
 | MISS-0.1-02-013 | OperationMode | Text | Operation mode of the scanner (e.g: Single Layer, Z-Stacking, Extened Focus....)  |
-| MISS-0.1-02-014 | ScanningParameterTags | Array of Tags | Configured parametes of the scanner(color correction, focus distance,...) |
+| MISS-0.1-02-014 | ScanningParameterTags | Array of Tags | Configured parametes of the scanner(color correction, focus distance,...) | 
 | MISS-0.1-02-015 | CompessionType | Text | Compession type of the scan |
 | MISS-0.1-02-016 | Comressio Quality | Text | Compession quality of the scan |
 | MISS-0.1-02-017 | ScanDate | Date, ISO8601 | Date when the scan was created |
