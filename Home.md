@@ -10,9 +10,12 @@ MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning
 * [Data describing Post-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
 * [Entire list of attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
 
+
+## Minimal quality standards and workflow requirements
+
 The following minimal quality standards and workflow requirements should be covered by MISS:
 
-## Pre-Scanning-Operations
+### Pre-Scanning-Operations
 
 Slide creation:
 -	The position of the tissue should be at least 3mm away from the edge of the Slide.
@@ -34,14 +37,14 @@ Slide cleaning:
 -	All fingerprints and dust must be removed with ethanol from both sides of the slides. 
 -	After the cleaning the slides must be immediately stored in the Racks for the scanner.
 
-Scanning-Operations
+###Scanning-Operations
 -	Cleaning of the slides with compressed air, to remove the dust, and quality control of the previous steps
 -	Scanning in semi-automatic mode (manually selection of the ROI), to remove the areas with air bubbles and not scanable tissue areas.
 -	Scanner settings must be adjusted according to intended use.
 -	Documentation of the scanner (Software-version, settings, serial number,…) 
 -	Unique filename (ID) for the scans (not the same ID as on the slide)   
 
-Post-Scanning-Operations
+###Post-Scanning-Operations
 -	Semi automated quality control of the scanned slides: 
 -	Percentage of scanning artifacts (Out-of-focus, stitching errors, color-correction errors,…) must be below a threshold according to intended use.
 -	Schedule rescan, for slides that does not fulfill the QC-Requirements. 
