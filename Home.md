@@ -5,9 +5,9 @@ The Minimal Information about Slides and Scans (MISS) aims to standardise data e
 ## MISS 0.1
 
 MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning-Operations" and "Post-Scanning-Operations". 
-* [Data describing Pre-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Biobank)
-* [Data describing Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Collection)
-* [Data describing Post-Scanning-Operations](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
+* [Pre Scanning (Slide) Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Biobank)
+* [Scanning Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Collection)
+* [ Post-Scanning (File) Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
 * [Entire list of attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
 
 
