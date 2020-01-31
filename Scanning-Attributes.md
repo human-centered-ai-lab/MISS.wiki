@@ -3,11 +3,26 @@ n MISS 0.1  ...
 
 | Attribute Code | Attribute Name | Allowed Values | Description|
 |---|---|---|---|
-| MISS-0.1-01 | ID | Text | Textual string of letters starting with the country code (according to standard ISO1366 alpha2) followed by the underscore “_” and post-fixed by a biobank ID or name specified by its juristic person (nationally specific)|
-| MISS-0.1-02  | Acronym | Text | Textual string of short name in use for the biobank. If applicable|
-| MISS-0.1-03  | Name | Text | Textual string of letters denoting the name of the biobank in English|
-| MISS-0.1-04 | URL | Text | Textual string of letters with the complete http-address for the biobank|
-| MISS-0.1-05 | Juristic Person | Text | Textual string of letters denoting the juristic person e.g. a university, concern, county council etc. for the biobank|
-| MISS-0.1-06 | Country | Text | ISO-standard (3166 alpha2), two letter code for the country of the biobank|
-| MISS-0.1-07 | Contact Information | Structured data | Contact information for the contact person of the biobank [MIABIS-2-07](https://github.com/MIABIS/miabis/wiki/Structured-data-and-lists#contact-information)|
-| MISS-0.1-108 | Description | Text | Textual string of letters with a description about the biobank in English.|
+| MISS-0.1-02-001 | Scan-UUID | Text |  |
+| MISS-0.1-02-002 | SlideConditionTags | Array of Tags | Slide conditions before scanning (e.g: Scanable, unscanable, bleached, cracked cover,..) |
+| MISS-0.1-02-003 | SlidePreprocessing | Array of Tags | Slide operations performed before scanning (e.g: Cleaned, Re-covered) |
+| MISS-0.1-02-004 | ScannerType | Text | Manufacturer and type of the scanner |
+| MISS-0.1-02-005 | Scanner-UUID | Text | Serial Number of the scanner |
+| MISS-0.1-02-006 | Resolution | Number | Scanning resolution in µm/pixel |
+| MISS-0.1-02-007 | Spectrum | Text | Type of scan specturm (RGB, Flourescense....)  |
+| MISS-0.1-02-008 | SpectrumColorResolution | Number | Bit depth of the spectrum (e.g: 8/10/12/14 Bit) |
+| MISS-0.1-02-009 | ScannerSW-Version | Text | Software version of the scanner |
+| MISS-0.1-02-010 | ScannerHW-Version | Text | Hardware version of the Scanner |
+| MISS-0.1-02-011 | ScannerFW-Version | Text | Firmware version of the Scanner |
+| MISS-0.1-02-012 | ScanningMode | Text | Scanning mode of the scanner (e.g: Automated, Semi-Automated, Manuel)  |
+| MISS-0.1-02-013 | OperationMode | Text | Operation mode of the scanner (e.g: Single Layer, Z-Stacking, Extened Focus....)  |
+| MISS-0.1-02-014 | ScanningParameterTags | Array of Tags | Configured parametes of the scanner(color correction, focus distance,...) |
+| MISS-0.1-02-015 | CompessionType | Text | Compession type of the scan |
+| MISS-0.1-02-016 | Comressio Quality | Text | Compession quality of the scan |
+| MISS-0.1-02-017 | ScanDate | Date, ISO8601 | Date when the scan was created |
+| MISS-0.1-02-018 | ScanArea | Array | X and Y dimensions of the area scanned |
+| MISS-0.1-02-019 | MaxScanableDimesion | Array | X and Y dimensions of the harware limits of the scanner in mm |
+| MISS-0.1-02-020 | MD5Checksum | Number | MD5 Checksum of the complete scan |
+| MISS-0.1-02-021 | ScanedFlieFormat | Text | Original file format |
+| MISS-0.1-02-022 | ScanedFlieFormatVersion | Text | Version of the file format |
+| MISS-0.1-02-023 | Filesize | Number | File size in byte |
