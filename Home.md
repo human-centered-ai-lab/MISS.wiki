@@ -37,7 +37,7 @@ Slide cleaning:
 -	All fingerprints and dust must be removed with ethanol from both sides of the slides. 
 -	After the cleaning the slides must be immediately stored in the Racks for the scanner.
 
-###Scanning-Operations
+### Scanning-Operations
 -	Cleaning of the slides with compressed air, to remove the dust, and quality control of the previous steps
 -	Scanning in semi-automatic mode (manually selection of the ROI), to remove the areas with air bubbles and not scanable tissue areas.
 -	Scanner settings must be adjusted according to intended use.
