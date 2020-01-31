@@ -4,11 +4,11 @@ The Minimal Information about Slides and Scans (MISS) aims to standardise data e
 
 The following minimal quality standards and workflow requirements should be covered by MISS:
 
-# Pre-Scanning-Operations
+## Pre-Scanning-Operations
 
 Slide creation:
-##	The position of the tissue should be at least 3mm away from the edge of the Slide.
-##	The edges of the coverslip should not protrude over the glass.   
+-	The position of the tissue should be at least 3mm away from the edge of the Slide.
+-	The edges of the coverslip should not protrude over the glass.   
 Slide documentation: 
 ##	Each slide should have a label on it. 
 ##	Containing a machine-readable (QC, Datamatrix, Barcode) and a human-readable part.
