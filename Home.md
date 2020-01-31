@@ -8,7 +8,7 @@ MISS 0.1 consists of three main components: "Pre-Scanning-Operations", "Scanning
 * [Pre Scanning (Slide) Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Biobank)
 * [Scanning Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Sample-Collection)
 * [ Post-Scanning (File) Attributes](https://github.com/MIABIS/miabis/wiki/Data-describing-Study)
-* [Entire list of attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
+* [Entire list of Attributes](https://github.com/MIABIS/miabis/wiki/Entire-list-of-attributes)
 
 
 ## Minimal quality standards and workflow requirements
