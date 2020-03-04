@@ -56,4 +56,4 @@ Slide cleaning:
 * Link 1
 
 ## Machine readable examples:
-* [MISS JSON example](https://github.com/MIABIS/miabis-xml)
+* MISS JSON example
