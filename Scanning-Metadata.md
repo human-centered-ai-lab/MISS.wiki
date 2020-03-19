@@ -18,7 +18,7 @@ n MISS 0.1  ...
 | MISS-0.1-02-013 | OperationMode | Text | Operation mode of the scanner (e.g: Single Layer, Z-Stacking, Extened Focus....)  |
 | MISS-0.1-02-014 | ScanningParameterTags | Array of Tags | Configured parametes of the scanner(color correction, focus distance,...) | 
 | MISS-0.1-02-015 | CompressionType | Text | Compession type of the scan |
-| MISS-0.1-02-016 | Compressio Quality | Text | Compession quality of the scan |
+| MISS-0.1-02-016 | CompressionQuality | Text | Compession quality of the scan |
 | MISS-0.1-02-017 | ScanDate | Date, ISO8601 | Date when the scan was created |
 | MISS-0.1-02-018 | ScanArea | Array | X and Y dimensions of the area scanned |
 | MISS-0.1-02-019 | MaxScanableDimesion | Array | X and Y dimensions of the harware limits of the scanner in mm |
