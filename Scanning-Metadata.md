@@ -17,12 +17,12 @@ n MISS 0.1  ...
 | MISS-0.1-02-012 | ScanningMode | Text | Scanning mode of the scanner (e.g: Automated, Semi-Automated, Manuel)  |
 | MISS-0.1-02-013 | OperationMode | Text | Operation mode of the scanner (e.g: Single Layer, Z-Stacking, Extened Focus....)  |
 | MISS-0.1-02-014 | ScanningParameterTags | Array of Tags | Configured parametes of the scanner(color correction, focus distance,...) | 
-| MISS-0.1-02-015 | CompessionType | Text | Compession type of the scan |
-| MISS-0.1-02-016 | Comressio Quality | Text | Compession quality of the scan |
+| MISS-0.1-02-015 | CompressionType | Text | Compession type of the scan |
+| MISS-0.1-02-016 | Compressio Quality | Text | Compession quality of the scan |
 | MISS-0.1-02-017 | ScanDate | Date, ISO8601 | Date when the scan was created |
 | MISS-0.1-02-018 | ScanArea | Array | X and Y dimensions of the area scanned |
 | MISS-0.1-02-019 | MaxScanableDimesion | Array | X and Y dimensions of the harware limits of the scanner in mm |
 | MISS-0.1-02-020 | MD5Checksum | Number | MD5 Checksum of the complete scan |
-| MISS-0.1-02-021 | ScanedFlieFormat | Text | Original file format |
-| MISS-0.1-02-022 | ScanedFlieFormatVersion | Text | Version of the file format |
+| MISS-0.1-02-021 | ScanedFileFormat | Text | Original file format |
+| MISS-0.1-02-022 | ScanedFileFormatVersion | Text | Version of the file format |
 | MISS-0.1-02-023 | Filesize | Number | File size in byte |
