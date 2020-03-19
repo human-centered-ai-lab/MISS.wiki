@@ -40,8 +40,8 @@ n MISS 0.1  ...
 | MISS-0.1-02-018 | ScanArea | Array | X and Y dimensions of the area scanned |
 | MISS-0.1-02-019 | MaxScanableDimesion | Array | X and Y dimensions of the harware limits of the scanner in mm |
 | MISS-0.1-02-020 | MD5Checksum | Number | MD5 Checksum of the complete scan |
-| MISS-0.1-02-021 | ScanedFlieFormat | Text | Original file format |
-| MISS-0.1-02-022 | ScanedFlieFormatVersion | Text | Version of the file format |
+| MISS-0.1-02-021 | ScanedFileFormat | Text | Original file format |
+| MISS-0.1-02-022 | ScanedFileFormatVersion | Text | Version of the file format |
 | MISS-0.1-02-023 | Filesize | Number | File size in byte |
 | MISS-0.1-03-001 | PreviewAvailable | Boolean | Flag if a preview image is available |
 | MISS-0.1-03-002 | LabelAvailable | Boolean | Flag if a label image is available |
