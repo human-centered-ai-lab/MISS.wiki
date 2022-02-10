@@ -9,8 +9,8 @@ n MISS 0.1  ...
 | MISS-0.1-03-004 | OOFErrorRate | Number | Count of pixes out of focus |
 | MISS-0.1-03-005 | TisuueAreaNotScanned | Boolean | Flag if the complete tissue is scanned |
 | MISS-0.1-03-006 | MD5Checksum | Number | MD5 Checksum of the complete scan |
-| MISS-0.1-03-007 | CompessionType | Text | Compession type of the scan |
-| MISS-0.1-03-008 | ComressionQuality | Text | Compession quality of the scan |
+| MISS-0.1-03-007 | CompressionType | Text | Compression type of the scan |
+| MISS-0.1-03-008 | CompressionQuality | Text | Compression quality of the scan |
 | MISS-0.1-03-009 | FileFormat | Text | File format |
 | MISS-0.1-03-010 | FileFormatVersion | Text | Version of the file format |
 | MISS-0.1-03-011 | Filesize | Number | File size in byte |
